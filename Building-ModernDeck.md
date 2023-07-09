@@ -8,61 +8,61 @@ To build on Windows, get [Node.js](https://nodejs.org/en/) and [Git](https://git
 macOS
 For macOS, you can install the necessary packages using [Homebrew](https://brew.sh/).
 
-brew install git node
+`brew install git node`
 
 Alternatively you can get Node from [here](https://nodejs.org/en/) and use Xcode Command Line Tools's built-in Git.
 
 Linux
 On Linux, it varies depending on your distribution. Here's some popular examples:
 
-sudo apt install git nodejs (Debian / Ubuntu-based)
+`sudo apt install git nodejs` (Debian / Ubuntu-based)
 
-sudo pacman -S git nodejs (Arch-based)
+`sudo pacman -S git nodejs` (Arch-based)
 
-sudo dnf install nodejs (Fedora-based)
+`sudo dnf install nodejs` (Fedora-based)
 
 Checking out
 Clone the repository in your terminal of choice.
 
-git clone https://github.com/hayden-droid/ModernDeck.git && cd ModernDeck
+`git clone https://github.com/hayden-droid/ModernDeck.git && cd ModernDeck`
 
 Finally, install all the necessary NPM dependencies.
 
-npm install
+`npm install`
 
-ℹ This'll take a few minutes, especially on slower internet connections.
+ℹ **This'll take a few minutes, especially on slower internet connections.**
 
 Building the Electron app
 From the main folder where you just were, you can run the app for testing using:
 
-npm start
+`npm start`
 
 This will run rollup and create an electron instance for it.
 
 ℹ Building ModernDeck's source with Rollup increments the Build number as well
 
-To start without building... npm run startNoBuild
+To start without building... `npm run startNoBuild`
 
-To update language data (DataI18n) from tweetdeck-i18n.csv... npm run updatei18n
+To update language data (DataI18n) from tweetdeck-i18n.csv... `npm run updatei18n`
 
 If you want to create the proper installers, you can run:
 
-npm run build ...to build for every platform your OS supports building for
+`npm run build` ...to build for every platform your OS supports building for
 
-npm run buildWindows ...to build for Windows
+`npm run buildWindows` ...to build for Windows
 
-npm run buildMac ...to build for macOS
+`npm run buildMac` ...to build for macOS
 
-npm run buildLinux ...to build for Linux
+`npm run buildLinux` ...to build for Linux
 
 ModernDeck also includes build.bat for Windows. It requires Windows 10/Windows Server 2019 or later, with WSL installed (including wsl.exe), with the proper tools (node, npm) installed on both WSL and Windows. This makes it very quick to build for every platform, including extension, except macOS, particularly because it doesn't require the electron build server.
 
-⚠ Building for macOS requires running under macOS. Under macOS, you can build for Windows, macOS, and Linux. Under both Linux and Windows, you can build for both Linux and Windows. (Windows requires WSL, see above)
+⚠ **Building for macOS requires running under macOS. Under macOS, you can build for Windows, macOS, and Linux. Under both Linux and Windows, you can build for both Linux and Windows. (Windows requires WSL, see above)**
 
 Building the browser extension
 First, you need to run rollup.
 
-npm run rollup
+`npm run rollup`
 
 This will transpile ModernDeck source and dependencies into a single moderndeck.js file. This needs to be run if you make JS changes under the ModernDeck/src directory
 
@@ -112,20 +112,9 @@ Click Load unpacked
 Select ModernDeck/common and click Select Folder
 
 Building Extension for Release
-Run node build/build.js from the root ModernDeck directory. The corresponding ZIPs will appear in the dist folder.
+`Run node build/build.js` from the root ModernDeck directory. The corresponding ZIPs will appear in the dist folder.
 
 ❓ Problems or questions?
 Don't hesitate to ask: [@memeitizer on Twitter](https://twitter.com/memeitizer), [@memeitizer on Twitter](https://twitter.com/memeitizer)
 
 If you think you found an issue with ModernDeck, please open up an issue on GitHub.
-
-Footer
-© 2023 GitHub, Inc.
-Footer navigation
-[Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
-[Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
-[Security](https://github.com/security)
-[Status](https://www.githubstatus.com/)
-[Docs](https://docs.github.com/)
-[Contact GitHub](https://support.github.com/?tags=dotcom-footer)
-[Prici](https://github.com/pricing)
